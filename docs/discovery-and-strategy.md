@@ -155,7 +155,7 @@ this flow. It would not attempt to automate an entire regulated process.
 
 ## Prototype strategy
 
-The private case produced a prototype brief rather than a production system.
+The case produced a prototype brief and a clickable prototype, not a production system.
 The concept focused on three views:
 
 - intake and missing-information signals;

@@ -2,21 +2,25 @@
 
 > Part of [From Document Management to Decision Management](../README.md).
 > Status: **designed, not run.** No sessions took place and no baselines
-> exist. All thresholds are illustrative, pre-registered hypotheses, not
-> targets or results.
+> exist. All thresholds are illustrative hypotheses, proposed to be
+> registered before the validation sessions; they are not targets or results.
 
 ## Approach
 
 - **5–8 moderated sessions** with analysts, using a clickable prototype that
-  walks through one synthetic case.
+  walks through one synthetic case. This gives **qualitative learning** about
+  comprehension, trust and friction. It does not give statistically robust
+  performance estimates; percentages below are read as patterns across a small
+  number of sessions, not as rates.
 - Combine qualitative observation with simple product events, where these can
   be instrumented.
-- Review the results against pre-registered kill and success signals, then
-  make a **go / narrow / hold** decision with Product and Compliance.
+- Review the results against kill and success signals registered before the
+  sessions, then make a **go / narrow / hold** decision with Product and
+  Compliance.
 
-The prototype demonstrates that the workflow and governance can be made
-tangible (**feasibility**). It cannot show that analysts or buyers want it
-(**demand**).
+The prototype demonstrates the proposed workflow and interaction concept. It
+does not establish technical ML feasibility, production readiness, customer
+demand or product-market fit.
 
 ## Kill signals
 
@@ -36,8 +40,10 @@ tangible (**feasibility**). It cannot show that analysts or buyers want it
 
 | Metric | Definition | What it tests |
 |---|---|---|
-| Source-attribution usage | Share of sessions with at least one source link opened | Whether attribution drives trust |
-| Completeness-gap detection | Share of sessions where the gap view is opened before approval | Whether gap checking is adopted |
+| Source-link use | Share of sessions with at least one source link opened | Whether attribution is *used*. Opening a link is behaviour, **not trust** |
+| Trust in attribution | Observed verification behaviour plus the participant's own rating and explanation (post-task question) | Whether attribution actually *increases confidence* in the evidence |
+| Completeness-panel use | Share of sessions where the completeness panel is opened before approval | Whether the panel is *noticed and used* |
+| Missing-evidence identification | Share of seeded gaps in the synthetic case that the participant correctly identifies before approval | Whether gap checking *works*: opening the panel is not the same as finding the gap |
 | Human-approval completion | Share of started reviews that are submitted | Governance friction |
 | Override rate | Share of submitted reviews that override the AI | Reliability, and rubber-stamping if very low |
 | Time to review | Median time from opening a case to submitting the review | Efficiency, once a baseline exists |
@@ -46,8 +52,10 @@ tangible (**feasibility**). It cannot show that analysts or buyers want it
 
 | Signal | Illustrative band | If outside the band |
 |---|---|---|
-| Source-attribution usage | ≥ 50% of sessions | Attribution may not drive trust |
-| Completeness-gap detection | ≥ 60% of sessions | The gap view may be skipped |
+| Source-link use | ≥ 50% of sessions | Attribution may be ignored |
+| Trust in attribution | Most participants rate source links as increasing confidence | Attribution may not drive trust |
+| Completeness-panel use | ≥ 60% of sessions | The panel may be skipped |
+| Missing-evidence identification | Most seeded gaps identified | Gap checking may not work as designed |
 | Human-approval completion | ≥ 70% of sessions reaching approval | Friction or confusion |
 | Override rate | 15–45% of submitted reviews | Below 10% may mean rubber-stamping; above 60% may mean low trust in extraction |
 | Overrides with a reason | 100% | A governance gap |

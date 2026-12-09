@@ -5,7 +5,7 @@
 **Portfolio case:** 03 of 5
 **Case type:** Independent recruitment case study
 **My role:** Individual author of the discovery, strategy and recommendation
-**Status:** Proposed strategy. Desk research and a private learning prototype only; not validated with customers and not implemented.
+**Status:** Proposed strategy. Desk research and a clickable prototype of the proposed workflow; not validated with customers and not implemented.
 **Context:** A document-management SaaS provider in regulated financial services, in a European market (anonymised)
 
 ---
@@ -15,8 +15,8 @@
 | | |
 |---|---|
 | **Challenge** | When AI can understand the evidence inside documents, where does product value move for a document-centric B2B SaaS provider in a regulated market? |
-| **My contribution** | I carried out the desk research, framed the thesis, compared three strategic options, designed governance and a validation plan, and built a small learning prototype. |
-| **Key decisions** | Decision management as the long-term direction; an **evidence workspace** as the first, conditional bet; **fund validation before engineering**, judged against pre-registered kill signals. |
+| **My contribution** | I carried out the desk research, framed the thesis, compared three strategic options, designed governance and a validation plan, and built a clickable prototype of the proposed workflow. |
+| **Key decisions** | Decision management as the long-term direction; an **evidence workspace** as the first, conditional bet; **fund validation before engineering**, judged against kill signals and thresholds registered before the validation sessions. |
 | **Rationale** | AI extraction alone is likely to commoditise. Trust, source attribution and auditability are harder to copy and matter most to regulated customers. |
 | **Proposed value** | Less effort to assemble complete, audit-ready evidence; visible gaps; unambiguous human accountability. |
 | **Evidence status** | Researched and designed. No interviews, user tests or customer validation. Nothing implemented. |
@@ -68,7 +68,7 @@ upsell. See [options and recommendation](docs/options-and-recommendation.md).
 
 ```mermaid
 flowchart LR
-    A["Desk research<br/>directional only"] --> B["Learning prototype<br/>feasibility, not demand"]
+    A["Desk research<br/>directional only"] --> B["Clickable prototype<br/>workflow concept, not demand"]
     B --> C["Fund validation<br/>moderated sessions"]
     C --> D{"Kill signals<br/>dominate?"}
     D -->|"Yes"| E["Hold: strengthen the<br/>existing platform path"]
@@ -82,7 +82,7 @@ flowchart LR
 ```
 
 - **Fund now:** moderated sessions on the prototype, reviewed against
-  pre-registered thresholds, ending in a go / narrow / hold decision with
+  proposed thresholds registered before the sessions, ending in a go / narrow / hold decision with
   Product and Compliance.
 - **Fund only if validation is positive:** a narrow pilot covering
   classification, extraction, **source attribution**, **completeness
@@ -90,8 +90,10 @@ flowchart LR
 - **Do not fund yet:** full MVP engineering, readiness signals, registry
   integrations, automated escalation, or any pricing or ROI claim.
 
-A private learning prototype explored the full workflow: case overview,
-evidence workspace, completeness panel and approval gate. The phased delivery
+A clickable prototype was built for the case and shows the full workflow: case
+overview, evidence workspace, completeness panel and approval gate. It is
+publicly reachable but deliberately not linked from this anonymised portfolio.
+It demonstrates the proposed workflow and interaction concept; it does not establish technical ML feasibility, production readiness, customer demand or product-market fit. The phased delivery
 plan, architecture outline and governance requirements are in
 [architecture, delivery and prototype exploration](docs/architecture-and-delivery.md).
 
@@ -123,7 +125,7 @@ reason, and human review must be meaningful, not a rubber stamp.
 
 | Phase | Scope | Gate |
 |---|---|---|
-| **Validate** | 5–8 moderated sessions | Pre-registered kill and success signals |
+| **Validate** | 5–8 moderated sessions (qualitative learning) | Kill and success signals registered before the sessions |
 | **Pilot build** | Attribution, completeness, human approval | Directionally positive validation |
 | **Expand** | Readiness signal, audit trail, export | Attribution and completeness proven valuable |
 | **Later** | Decision preparation (Option C) | Separately validated |
@@ -140,7 +142,7 @@ links, or expecting the AI to approve cases. See the
 |---|---|
 | Market, compliance and competitor research | **Researched** (public sources; directional) |
 | Document-to-decision thesis; options; recommendation | **Proposed** |
-| Workflow and governance in a learning prototype | **Built** privately (feasibility, not demand). Not published |
+| Workflow and interaction concept in a clickable prototype | **Built** for the case; deliberately not linked here. Concept only: not ML feasibility, production readiness, demand or product-market fit |
 | Evaluation, governance, validation plan, thresholds | **Designed** |
 | Economics and routing | **Assumption-based** |
 | Interviews, user testing, evaluation runs | **Not done** |
@@ -151,8 +153,8 @@ links, or expecting the AI to approve cases. See the
 - AI-first strategy starts by reframing the user problem, not by adding GenAI
   to an existing screen.
 - A compelling direction still needs a narrow, testable first bet.
-- A prototype proves **feasibility**, not **demand**.
-- Pre-register kill signals before running sessions.
+- A clickable prototype demonstrates a **workflow concept**, not ML feasibility or **demand**.
+- Register kill signals and thresholds before running sessions.
 - Human approval is a product boundary, not a fallback message.
 
 **If pursued,** the first step would be the moderated validation sessions.
@@ -169,7 +171,7 @@ links, or expecting the AI to approve cases. See the
 [Evaluation and guardrails](docs/evaluation-and-guardrails.md)
 
 **Confidentiality:** the company, its products, the market and the regulatory
-specifics are anonymised. The original case materials and prototype are not
-published.
+specifics are anonymised. The original case materials are not published, and
+the original prototype and video are deliberately not linked.
 
 Part of the [portfolio of Mark Verhoeven](https://github.com/markverhoeven69).

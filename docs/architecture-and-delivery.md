@@ -5,14 +5,14 @@
 
 ## Prototype exploration
 
-A private, clickable learning prototype explored the evidence-workspace workflow end to end with synthetic case documents:
+A clickable prototype was built for the case to show the evidence-workspace workflow end to end with synthetic case documents. It is publicly reachable but deliberately not linked from this anonymised portfolio.
 
 1. **Case overview:** a document list with classifications and case status.
 2. **Evidence workspace:** a document preview next to extracted fields, each linked to its source passage.
 3. **Completeness panel:** a checklist with the gaps made visible.
 4. **Approval gate:** a human approves, or overrides with a reason. The AI never sets the outcome.
 
-**What it was for:** testing whether the workflow and governance model are coherent, and preparing moderated validation sessions. It demonstrates **feasibility, not demand**, and it is not production software.
+**What it was for:** testing whether the workflow and governance model are coherent, and preparing moderated validation sessions. It demonstrates the proposed workflow and interaction concept; it does not establish technical ML feasibility, production readiness, customer demand or product-market fit.
 
 ## Phased delivery
 

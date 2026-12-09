@@ -23,7 +23,7 @@ a possible later upsell, only if validated.
 
 | Choice | Description | Recommendation |
 |---|---|---|
-| **Fund validation** | Moderated sessions on the prototype, review against pre-registered thresholds, update the assumption ledger, gate engineering | **Recommended.** Low cost, high learning |
+| **Fund validation** | Moderated sessions on the prototype, review against proposed thresholds registered before the sessions, update the assumption ledger, gate engineering | **Recommended.** Low cost, high learning |
 | **Fund MVP engineering** | Start a broad multi-capability build | **Not recommended.** Evidence is insufficient; high risk of over-building |
 
 ## Phased scope

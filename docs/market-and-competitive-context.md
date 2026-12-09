@@ -5,15 +5,15 @@
 
 ## Market signals
 
-Desk research on regulated financial services pointed to five directional signals:
+Desk research on regulated financial services pointed to five signals. No traceable public source is cited here, because the anonymisation-safe primary sources were not verified, so each signal is a **directional hypothesis** to test in buyer interviews, not an established fact.
 
-| # | Signal | Why it matters for the product | Confidence |
+| # | Signal | Why it matters for the product | Status |
 |---|---|---|---|
-| 1 | **Administrative overhead constrains capacity.** Compliance and advisory teams spend a large share of their time on documentation, against a background of labour shortages and accumulating regulation | Passive storage does not address the main constraint, which is time. Value lies in removing manual process steps | High (desk research) |
-| 2 | **Knowledge sits in people, not workflows.** Compliance often depends on individual senior specialists rather than institutionalised, reproducible case files | Staff turnover can stall files and raise risk. Auditability needs software that builds case context reproducibly | Medium |
-| 3 | **From one-off intake to continuous monitoring.** Supervisory focus is shifting from one-time client acceptance towards ongoing review of whether a client's profile still matches the risk appetite | Systems built for one-time uploads may fall short; persistent review loops become relevant | High (desk research) |
-| 4 | **High AI intent, governance uncertainty.** Appetite for AI in text-heavy extraction is high, but concerns about data leakage and black-box outputs slow adoption | Accuracy alone does not win acceptance. Output must be explainable to supervisors, so explainability is a product constraint | Medium–high |
-| 5 | **Supervisory pressure reaches the mid-market.** Scrutiny is no longer concentrated on large banks; mid-sized professional-services firms and financial service providers also face direct review | Supervisory risk may act as a purchase trigger. To be validated in buyer interviews | High (desk research) |
+| 1 | **Administrative overhead constrains capacity.** Compliance and advisory teams spend a large share of their time on documentation, against a background of labour shortages and accumulating regulation | Passive storage does not address the main constraint, which is time. Value lies in removing manual process steps | Directional hypothesis |
+| 2 | **Knowledge sits in people, not workflows.** Compliance often depends on individual senior specialists rather than institutionalised, reproducible case files | Staff turnover can stall files and raise risk. Auditability needs software that builds case context reproducibly | Directional hypothesis |
+| 3 | **From one-off intake to continuous monitoring.** Supervisory focus is shifting from one-time client acceptance towards ongoing review of whether a client's profile still matches the risk appetite | Systems built for one-time uploads may fall short; persistent review loops become relevant | Directional hypothesis |
+| 4 | **High AI intent, governance uncertainty.** Appetite for AI in text-heavy extraction is high, but concerns about data leakage and black-box outputs slow adoption | Accuracy alone does not win acceptance. Output must be explainable to supervisors, so explainability is a product constraint | Directional hypothesis |
+| 5 | **Supervisory pressure reaches the mid-market.** Scrutiny is no longer concentrated on large banks; mid-sized professional-services firms and financial service providers also face direct review | Supervisory risk may act as a purchase trigger. To be validated in buyer interviews | Directional hypothesis |
 
 ## Competitive landscape (by category)
 
