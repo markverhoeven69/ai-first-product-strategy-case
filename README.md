@@ -1,253 +1,177 @@
 # From Document Management to Decision Management
 
-## An AI-First Product Strategy Case Study
+### AI-first B2B SaaS product strategy
 
-> A product strategy case exploring how AI could transform a document-centric
-> B2B SaaS product from storing and processing information toward
-> evidence-grounded decision support.
+**Portfolio case:** 03 of 5
+**Case type:** Independent recruitment case study
+**My role:** Individual author of the discovery, strategy and recommendation
+**Status:** Proposed strategy. Desk research and a clickable prototype of the proposed workflow; not validated with customers and not implemented.
+**Context:** A document-management SaaS provider in regulated financial services, in a European market (anonymised)
 
-This case was developed during a real Senior AI Product Manager selection
-process. It represents independent product discovery and strategy work, not a
-product implemented by or at the company used as context.
+---
 
-## Executive summary
+## 1. Executive summary
 
-Document-centric workflows are usually designed around collecting, finding,
-and processing information. AI changes the product question:
+| | |
+|---|---|
+| **Challenge** | When AI can understand the evidence inside documents, where does product value move for a document-centric B2B SaaS provider in a regulated market? |
+| **My contribution** | I carried out the desk research, framed the thesis, compared three strategic options, designed governance and a validation plan, and built a clickable prototype of the proposed workflow. |
+| **Key decisions** | Decision management as the long-term direction; an **evidence workspace** as the first, conditional bet; **fund validation before engineering**, judged against kill signals and thresholds registered before the validation sessions. |
+| **Rationale** | AI extraction alone is likely to commoditise. Trust, source attribution and auditability are harder to copy and matter most to regulated customers. |
+| **Proposed value** | Less effort to assemble complete, audit-ready evidence; visible gaps; unambiguous human accountability. |
+| **Evidence status** | Researched and designed. No interviews, user tests or customer validation. Nothing implemented. |
 
-> If a system can understand the evidence inside documents, should the product
-> stop at document management—or help users prepare better decisions?
+## 2. Context and my role
 
-My working thesis was that documents would remain essential, especially in
-regulated workflows, but increasingly act as **evidence objects** within a
-decision process.
+I developed this case independently during a selection process for a senior AI
+product management role. It is based on public desk research and my own
+reasoning, and does not represent the company's internal strategy or roadmap.
 
-I explored this thesis through market and competitor research, explicit
-hypotheses and falsification criteria, a proposed AI-first experience,
-evaluation and governance design, product-economics assumptions, and a
-prototype brief.
+## 3. Business problem and desired outcomes
 
-This is a **strategy and discovery case**. It does not claim customer
-validation, production deployment, or adoption by the company used as context.
+In document-heavy, regulated workflows, much of the effort goes into finding
+information across documents, checking that evidence is complete, connecting it
+to policy, spotting contradictions and preparing a decision that someone else
+must account for.
 
-## The product challenge
+Faster search or extraction helps, but may not change the highest-value part:
+**reaching a decision that is evidence-based, explainable and auditable.** My
+thesis: documents remain essential, but increasingly act as **evidence objects**
+inside a decision process. Desk research supported this: administrative
+overhead, a shift towards continuous monitoring and supervisory pressure reaching
+the mid-market all point from storage towards evidence preparation. See
+[market and competitive context](docs/market-and-competitive-context.md).
 
-In document-heavy B2B workflows, users often spend substantial effort:
+## 4. Users and stakeholders
 
-- finding the correct information across multiple documents;
-- checking whether required evidence is complete;
-- connecting evidence to policy or workflow requirements;
-- identifying contradictions and missing information;
-- preparing a decision that another person must review;
-- documenting why a decision was made.
+Compliance wants source-linked evidence and human sign-off, and fears black-box
+outputs. Operations wants faster evidence assembly without extra clicks. IT
+wants bounded scope and clear evaluation gates. Executives want a
+differentiated bet without unvalidated costs. Customer success needs clear AI
+limitations. These tensions shape the recommendation; see
+[stakeholder trade-offs](docs/stakeholder-tradeoffs.md).
 
-Improving document search or extraction can reduce effort, but it may not
-change the highest-value part of the workflow: **reaching a decision that is
-evidence-based, explainable, and auditable**.
+## 5. Strategic options and trade-offs
 
-## Why AI changes the product question
+| Option | Description | Assessment |
+|---|---|---|
+| **A: AI-enhanced document management** | AI assistance on existing storage and retrieval | Foundation; low risk, but likely to commoditise |
+| **B: Evidence workspace** | Documents, extracted facts, gaps and human approval in one case view | **Conditional lead.** Differentiates on trust and auditability |
+| **C: Decision preparation** | Readiness assessments and drafted rationale | Long-term direction; deferred. Risk of being read as an AI decision |
 
-The conventional product question is:
+The core trade-off is **trust-first versus automation-first**. Trust-first adds
+an approval step, but gives stronger regulatory defensibility, a narrower
+engineering scope, clearer learning signals and keeps Option C open as a later
+upsell. See [options and recommendation](docs/options-and-recommendation.md).
 
-> How can we make document handling faster?
-
-The AI-first question is:
-
-> How can we help a user understand whether the available evidence is
-> sufficient to make a decision—and show why?
-
-That reframing moves the value proposition:
-
-```text
-Store documents
-→ Find information
-→ Extract fields
-→ Understand evidence
-→ Prepare a decision
-→ Support human action
-```
-
-The opportunity is not to remove human accountability. It is to reduce the
-work required to reach a well-supported decision.
-
-## Product thesis
-
-### Working hypothesis
-
-**Document management can evolve into decision management when AI turns
-unstructured documents into traceable evidence, exposes uncertainty, and
-prepares decisions for human approval.**
-
-This thesis would be rejected or revised if discovery showed that:
-
-- target users primarily value document-processing efficiency;
-- users do not understand or trust the idea of decision readiness;
-- users do not meaningfully influence the final decision;
-- evidence traceability is insufficient for review;
-- customers will not pay for decision support beyond existing workflow tools.
-
-## Discovery approach
-
-The case followed a discovery-to-strategy sequence:
-
-1. Frame the current product and market problem.
-2. Research the market and competitive landscape using public information.
-3. Identify where AI may change user value rather than add a feature.
-4. Convert strategic beliefs into falsifiable hypotheses.
-5. Design a focused prototype experiment.
-6. Define evaluation, trust, governance, and human-control boundaries.
-7. Model economic assumptions and routing choices.
-8. Translate the direction into a proposed roadmap and product requirements.
-
-The purpose was not to produce a polished AI vision. It was to identify what
-would need to be true before committing to the direction.
-
-Read [Discovery and strategy](docs/discovery-and-strategy.md) for the deeper
-product reasoning.
-
-## From documents to decisions
-
-The proposed experience focused on a compact decision flow:
+## 6. Product recommendation
 
 ```mermaid
 flowchart LR
-    A["Document and workflow input"]
-    B["Contextual understanding"]
-    C["Evidence extraction"]
-    D["Completeness and<br/>contradiction checks"]
-    E["Decision-readiness view"]
-    F["Confidence, citations,<br/>and uncertainty"]
-    G["Human review"]
-    H["Human decision"]
-    I["Workflow action<br/>and audit trail"]
-    J["Feedback for evaluation"]
+    A["Desk research<br/>directional only"] --> B["Clickable prototype<br/>workflow concept, not demand"]
+    B --> C["Fund validation<br/>moderated sessions"]
+    C --> D{"Kill signals<br/>dominate?"}
+    D -->|"Yes"| E["Hold: strengthen the<br/>existing platform path"]
+    D -->|"No, wedge engages"| F["Narrow pilot build<br/>attribution · completeness · human approval"]
+    F --> G["Later phases<br/>readiness signal · audit trail"]
 
-    A --> B --> C --> D --> E --> F --> G --> H --> I --> J
-    J -. "review before product changes" .-> B
-
-    classDef deterministic fill:#dbeafe,stroke:#2563eb,color:#111827;
-    classDef ai fill:#fef3c7,stroke:#d97706,color:#111827;
-    classDef human fill:#dcfce7,stroke:#16a34a,color:#111827;
-
-    class A,D,I,J deterministic;
-    class B,C,E,F ai;
-    class G,H human;
+    classDef human fill:#83CFD2,stroke:#10283B,color:#10283B;
+    classDef gate fill:#FFFFFF,stroke:#10283B,color:#10283B;
+    class C,F human;
+    class D gate;
 ```
 
-This diagram is a **proposed product flow**, not a production architecture.
+- **Fund now:** moderated sessions on the prototype, reviewed against
+  proposed thresholds registered before the sessions, ending in a go / narrow / hold decision with
+  Product and Compliance.
+- **Fund only if validation is positive:** a narrow pilot covering
+  classification, extraction, **source attribution**, **completeness
+  checking** and a **human approval gate**.
+- **Do not fund yet:** full MVP engineering, readiness signals, registry
+  integrations, automated escalation, or any pricing or ROI claim.
 
-## Proposed AI-first experience
+A clickable prototype was built for the case and shows the full workflow: case
+overview, evidence workspace, completeness panel and approval gate. It is
+publicly reachable but deliberately not linked from this anonymised portfolio.
+It demonstrates the proposed workflow and interaction concept; it does not establish technical ML feasibility, production readiness, customer demand or product-market fit. The phased delivery
+plan, architecture outline and governance requirements are in
+[architecture, delivery and prototype exploration](docs/architecture-and-delivery.md).
 
-The prototype brief concentrated on three questions:
+## 7. Data & AI considerations
 
-1. **What evidence is present or missing?**
-2. **How does each conclusion trace back to source material?**
-3. **Is the case ready for a human decision?**
+- **Evidence grounding:** every material conclusion traces to a source; facts,
+  interpretations and unknowns stay distinct.
+- **Layered evaluation:** deterministic checks, model evaluation, expert review
+  and human-behaviour measures, rather than one "accuracy" number.
+- **Model routing as an economic decision:** the unit is cost per safely
+  completed workflow, not cost per token.
 
-The proposed experience included:
+See [discovery and strategy](docs/discovery-and-strategy.md) and
+[evaluation and guardrails](docs/evaluation-and-guardrails.md).
 
-- document intake with missing-information signals;
-- an evidence view connecting extracted facts to their sources;
-- a decision-readiness summary;
-- visible confidence and uncertainty;
-- human confirmation, override, or escalation;
-- an audit trail of evidence and decisions.
+## 8. Governance and risks
 
-The case contains a prototype design brief and experiment plan. It does not
-claim a live AI implementation.
+AI may organise evidence and prepare a case, but **never makes the final
+regulated decision**. Material conclusions need citations, overrides need a
+reason, and human review must be meaningful, not a rubber stamp.
 
-## Evaluation strategy
-
-The evaluation design separates:
-
-| Layer | Core question |
+| Risk | Mitigation |
 |---|---|
-| **Extraction quality** | Did the system identify the relevant evidence correctly? |
-| **Completeness** | Did it detect missing or contradictory information? |
-| **Grounding** | Can every material conclusion be traced to a source? |
-| **Decision quality** | Is the prepared assessment useful to an expert reviewer? |
-| **Calibration** | Does expressed confidence match observed reliability? |
-| **Human behavior** | Do users appropriately accept, challenge, or override the AI? |
+| The recommendation is read as validated, or "proceed" as "build" | Fund validation by default; a separate gate before engineering |
+| Workspace confused with automated decisions | Defer the readiness signal; careful language |
+| Governance friction lowers adoption | Treat approval friction as a kill signal; redesign the gate rather than remove it |
 
-Numeric thresholds in the original case were design targets, not measured
-performance.
+## 9. Roadmap and success metrics
 
-## Trust and guardrails
+| Phase | Scope | Gate |
+|---|---|---|
+| **Validate** | 5–8 moderated sessions (qualitative learning) | Kill and success signals registered before the sessions |
+| **Pilot build** | Attribution, completeness, human approval | Directionally positive validation |
+| **Expand** | Readiness signal, audit trail, export | Attribution and completeness proven valuable |
+| **Later** | Decision preparation (Option C) | Separately validated |
 
-The proposed product boundary was explicit:
+**Proposed metrics** (no baselines; illustrative thresholds only): attribution
+usage, gap detection, approval completion, override rate and time to review.
+**Kill signals** include users wanting only better search, distrusting source
+links, or expecting the AI to approve cases. See the
+[validation plan](docs/validation-plan.md).
 
-- AI may organize evidence and prepare a decision.
-- AI must expose missing information and uncertainty.
-- Material conclusions require source citations.
-- Low-confidence or high-impact cases require human review.
-- Users must be able to inspect, challenge, and override the assessment.
-- The human remains accountable for the final regulated decision.
-- AI does not autonomously approve, reject, report, or take consequential
-  external action.
-
-Trust infrastructure is part of the product, not a compliance layer added
-after the experience is designed.
-
-See [Evaluation and guardrails](docs/evaluation-and-guardrails.md).
-
-## Product economics and model decisions
-
-The case explored a routing hypothesis:
-
-- use lower-cost models or deterministic logic for high-volume,
-  well-structured tasks;
-- reserve stronger reasoning capabilities for ambiguous, high-value steps;
-- price the product around workflow value rather than token consumption;
-- track AI cost per completed workflow, not only cost per model request.
-
-The routing mix, workflow costs, pricing, and margins were working assumptions
-for validation—not observed economics.
-
-## What I would validate before scaling
-
-1. Do users understand and value “decision readiness”?
-2. Does the proposed experience reduce review effort without reducing trust?
-3. Can every material conclusion remain traceable to source evidence?
-4. Do confidence and escalation rules produce appropriate human behavior?
-5. Which steps genuinely require AI, and which should remain deterministic?
-6. Does the value created justify the inference and human-review costs?
-7. Does the product remain clearly assistive rather than autonomous?
-8. Which legal and governance requirements apply to the final use case?
-
-## Key product learnings
-
-- AI-first strategy begins by reframing the user problem, not adding GenAI to
-  an existing screen.
-- Documents can become evidence objects without becoming less important.
-- Trust, explainability, and auditability can be part of the value
-  proposition.
-- A decision-support product must design uncertainty, not hide it.
-- Human approval is a product boundary, not a fallback message.
-- Model routing is both an experience decision and an economic decision.
-- A compelling strategic direction still needs falsification criteria.
-- Product roadmaps should follow validated risk, not AI capability novelty.
-
-## What this case demonstrates
-
-- strategic reframing of an established B2B SaaS category;
-- hypothesis-driven AI product discovery;
-- product design for a regulated workflow context;
-- evidence-grounded and human-controlled AI architecture;
-- evaluation and governance designed alongside the experience;
-- economic reasoning about model use and workflow value;
-- translation from strategy into a prototype brief and proposed roadmap;
-- clear separation between researched context, assumptions, proposals, and
-  validated facts.
-
-## Status
+## 10. Evidence and validation status
 
 | Element | Status |
 |---|---|
-| Public market and product research | **RESEARCHED** |
-| Document-to-decision thesis | **HYPOTHESIZED** |
-| AI-first experience | **PROPOSED** |
-| Prototype experiment | **DESIGNED** |
-| Evaluation and governance approach | **DESIGNED** |
-| Economics and routing | **ASSUMPTION-BASED** |
-| Customer validation | **NOT CLAIMED** |
-| Company implementation or production deployment | **NOT CLAIMED** |
+| Market, compliance and competitor research | **Researched** (public sources; directional) |
+| Document-to-decision thesis; options; recommendation | **Proposed** |
+| Workflow and interaction concept in a clickable prototype | **Built** for the case; deliberately not linked here. Concept only: not ML feasibility, production readiness, demand or product-market fit |
+| Evaluation, governance, validation plan, thresholds | **Designed** |
+| Economics and routing | **Assumption-based** |
+| Interviews, user testing, evaluation runs | **Not done** |
+| Customer validation, willingness to pay, implementation | **Not claimed** |
+
+## 11. Key learnings and next steps
+
+- AI-first strategy starts by reframing the user problem, not by adding GenAI
+  to an existing screen.
+- A compelling direction still needs a narrow, testable first bet.
+- A clickable prototype demonstrates a **workflow concept**, not ML feasibility or **demand**.
+- Register kill signals and thresholds before running sessions.
+- Human approval is a product boundary, not a fallback message.
+
+**If pursued,** the first step would be the moderated validation sessions.
+
+---
+
+**Supporting documents:**
+[Discovery and strategy](docs/discovery-and-strategy.md) ·
+[Market and competitive context](docs/market-and-competitive-context.md) ·
+[Options and recommendation](docs/options-and-recommendation.md) ·
+[Stakeholder trade-offs](docs/stakeholder-tradeoffs.md) ·
+[Architecture, delivery and prototype exploration](docs/architecture-and-delivery.md) ·
+[Validation plan](docs/validation-plan.md) ·
+[Evaluation and guardrails](docs/evaluation-and-guardrails.md)
+
+**Confidentiality:** the company, its products, the market and the regulatory
+specifics are anonymised. The original case materials are not published, and
+the original prototype and video are deliberately not linked.
+
+Part of the [portfolio of Mark Verhoeven](https://github.com/markverhoeven69).

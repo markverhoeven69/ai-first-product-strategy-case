@@ -57,7 +57,7 @@ The discovery process separated five layers:
 |---|---|---|
 | **Problem** | Where do users spend effort or experience risk today? | Interviews, workflow observation, operational data |
 | **Value shift** | What becomes possible because AI can interpret unstructured evidence? | Prototype testing and task comparison |
-| **Trust** | What must users see before relying on the output? | Usability research, override behavior, expert review |
+| **Trust** | What must users see before relying on the output? | Usability research, override behaviour, expert review |
 | **Economics** | Does the value justify AI and review costs? | Usage data, cost telemetry, pricing research |
 | **Adoption** | Can the new experience fit existing responsibilities and controls? | Buying-process and workflow validation |
 
@@ -70,7 +70,7 @@ more than another improvement in document search or extraction.
 
 **Evidence needed:**
 
-- users recognize the decision-readiness concept;
+- users recognise the decision-readiness concept;
 - they can identify a current workflow where it would help;
 - it reduces review effort or uncertainty;
 - value remains after accounting for verification work.
@@ -102,7 +102,7 @@ lead to better-calibrated human use than presenting one definitive answer.
 - low-confidence outputs are challenged more often;
 - high-confidence outputs are not accepted blindly;
 - users understand why a case is uncertain;
-- escalation behavior matches risk.
+- escalation behaviour matches risk.
 
 **Falsification signal:** Confidence signals confuse users or create false
 reassurance.
@@ -155,7 +155,7 @@ this flow. It would not attempt to automate an entire regulated process.
 
 ## Prototype strategy
 
-The private case produced a prototype brief rather than a production system.
+The case produced a prototype brief and a clickable prototype, not a production system.
 The concept focused on three views:
 
 - intake and missing-information signals;
@@ -175,12 +175,12 @@ integration.
 - Does the experience reduce effort compared with the current workflow?
 - Which part creates enough value to justify further investment?
 
-## Prioritization logic
+## Prioritisation logic
 
 The roadmap should follow risk:
 
 1. Validate the user problem and decision-readiness concept.
-2. Validate evidence traceability and human-control behavior.
+2. Validate evidence traceability and human-control behaviour.
 3. Benchmark extraction, completeness, and grounding.
 4. Validate integration into the real workflow.
 5. Measure workflow value and operating cost.
