@@ -37,7 +37,10 @@ must account for.
 Faster search or extraction helps, but may not change the highest-value part:
 **reaching a decision that is evidence-based, explainable and auditable.** My
 thesis: documents remain essential, but increasingly act as **evidence objects**
-inside a decision process.
+inside a decision process. Desk research supported this: administrative
+overhead, a shift towards continuous monitoring and supervisory pressure reaching
+the mid-market all point from storage towards evidence preparation. See
+[market and competitive context](docs/market-and-competitive-context.md).
 
 ## 4. Users and stakeholders
 
@@ -86,6 +89,11 @@ flowchart LR
   checking** and a **human approval gate**.
 - **Do not fund yet:** full MVP engineering, readiness signals, registry
   integrations, automated escalation, or any pricing or ROI claim.
+
+A private learning prototype explored the full workflow: case overview,
+evidence workspace, completeness panel and approval gate. The phased delivery
+plan, architecture outline and governance requirements are in
+[architecture, delivery and prototype exploration](docs/architecture-and-delivery.md).
 
 ## 7. Data & AI considerations
 
@@ -150,6 +158,15 @@ links, or expecting the AI to approve cases. See the
 **If pursued,** the first step would be the moderated validation sessions.
 
 ---
+
+**Supporting documents:**
+[Discovery and strategy](docs/discovery-and-strategy.md) ·
+[Market and competitive context](docs/market-and-competitive-context.md) ·
+[Options and recommendation](docs/options-and-recommendation.md) ·
+[Stakeholder trade-offs](docs/stakeholder-tradeoffs.md) ·
+[Architecture, delivery and prototype exploration](docs/architecture-and-delivery.md) ·
+[Validation plan](docs/validation-plan.md) ·
+[Evaluation and guardrails](docs/evaluation-and-guardrails.md)
 
 **Confidentiality:** the company, its products, the market and the regulatory
 specifics are anonymised. The original case materials and prototype are not
