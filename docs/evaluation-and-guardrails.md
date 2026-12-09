@@ -39,7 +39,7 @@ A representative evaluation set should include:
 - unsupported conclusions;
 - low-confidence cases;
 - edge cases across relevant customer workflows;
-- examples where the correct behavior is to abstain or escalate.
+- examples where the correct behaviour is to abstain or escalate.
 
 Each case should contain:
 
@@ -48,7 +48,7 @@ Each case should contain:
 - acceptable and unacceptable conclusions;
 - required source references;
 - expected confidence range;
-- expected human-control behavior;
+- expected human-control behaviour;
 - severity if the system is wrong.
 
 The dataset should be reviewed by appropriate domain experts before it is used
@@ -58,7 +58,7 @@ as a release gate.
 
 ### 1. Deterministic tests
 
-Use deterministic checks for behavior that should always hold:
+Use deterministic checks for behaviour that should always hold:
 
 - required fields are present;
 - every material conclusion has a valid source reference;
@@ -90,7 +90,7 @@ Domain experts should assess whether:
 - omissions could change the human decision;
 - the result reduces work without weakening accountability.
 
-### 4. Human behavior
+### 4. Human behaviour
 
 Measure whether users:
 
@@ -141,13 +141,13 @@ The proposed autonomy boundary is:
 
 | Action | AI role | Human role |
 |---|---|---|
-| Organize and classify evidence | Assist | Review exceptions |
+| Organise and classify evidence | Assist | Review exceptions |
 | Extract facts | Propose | Verify material or low-confidence facts |
 | Detect missing or conflicting information | Flag | Resolve |
 | Prepare a decision-readiness assessment | Draft | Inspect and challenge |
 | Explain supporting rationale | Provide citations and reasoning | Judge sufficiency |
-| Make the final regulated decision | Not authorized | Decide |
-| Trigger consequential external action | Not authorized | Explicitly approve and execute |
+| Make the final regulated decision | Not authorised | Decide |
+| Trigger consequential external action | Not authorised | Explicitly approve and execute |
 
 Human review must be meaningful. If users routinely approve outputs without
 inspection, the workflow has created automation bias rather than responsible
@@ -210,7 +210,7 @@ Before implementation, the team would need to define:
 - data residency;
 - model-provider boundaries;
 - whether data can be used for training;
-- redaction and minimization;
+- redaction and minimisation;
 - incident response;
 - applicable contractual and legal requirements.
 
@@ -220,7 +220,7 @@ classification.
 
 ## Graceful failure
 
-A trustworthy product needs useful behavior when AI is unavailable or
+A trustworthy product needs useful behaviour when AI is unavailable or
 uncertain:
 
 - preserve document access and deterministic workflow steps;
@@ -255,7 +255,7 @@ and rollback controls.
 
 ### Phase 5 — Controlled expansion
 
-Expand only when evaluation and human behavior meet workflow-specific release
+Expand only when evaluation and human behaviour meet workflow-specific release
 criteria.
 
 This roadmap is proposed. It was not implemented as part of the case.
@@ -269,10 +269,10 @@ Trust can create user and business value when it is visible in the experience:
 - auditability supports review;
 - explicit autonomy boundaries clarify accountability;
 - evaluation gates reduce unsafe releases;
-- controlled feedback supports improvement without silent behavior changes.
+- controlled feedback supports improvement without silent behaviour changes.
 
 The strongest product opportunity is not autonomous decision-making. It is a
-system that helps experts reach decisions with better-organized evidence,
+system that helps experts reach decisions with better-organised evidence,
 clearer uncertainty, and less avoidable effort.
 
 ## Claims intentionally not made
