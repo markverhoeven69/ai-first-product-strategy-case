@@ -175,3 +175,5 @@ specifics are anonymised. The original case materials are not published, and
 the original prototype and video are deliberately not linked.
 
 Part of the [portfolio of Mark Verhoeven](https://github.com/markverhoeven69).
+
+[← Previous: 02 AI Job Agent](https://github.com/markverhoeven69/ai-job-agent-case-study) · [Portfolio overview](https://github.com/markverhoeven69/markverhoeven69) · [Next: 04 Business Architecture & Integration →](https://github.com/markverhoeven69/digital-architecture-integration-case)
