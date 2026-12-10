@@ -1,5 +1,7 @@
 # From Document Management to Decision Management
 
+<img src="assets/cover.png" width="100%" alt="Case 03 cover: AI-first B2B SaaS Product Strategy, from documents to evidence-grounded decisions. Documents feed an evidence layer that passes a review gate before decision support. Recruitment case, proposal.">
+
 ### AI-first B2B SaaS product strategy
 
 **Portfolio case:** 03 of 5
